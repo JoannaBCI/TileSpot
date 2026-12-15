@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="TileSpot" width="100%" />
-
-<br />
-
-<img src="assets/under-development.jpg" alt="Under Development" width="100%" />
+<img src="assets/banner.jpg" alt="TileSpot - Under Development" width="100%" />
 
 </div>
 
@@ -14,7 +10,7 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with machine-learni
 
 <br />
 
-<img src="assets/features.jpg" alt="Features" width="100%" />
+<img src="assets/planned-features.jpg" alt="Planned Features" width="100%" />
 
 * Recursively scans folders for paired DAPI (`ch00`) and PLA (`ch01`) TileScan images
 * Exports ImageJ ROI sets (`.zip`) and flattened labeled nuclear overlays for visual QC
@@ -26,11 +22,12 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with machine-learni
 
 <br />
 
-<img src="assets/download.jpg" alt="Download" width="100%" />
+<img src="assets/roadmap.jpg" alt="Current Status & Roadmap" width="100%" />
 
-* **Status:** Currently in active development (pre-release)
-* Requires [Fiji](https://fiji.sc) or [ImageJ](https://imagej.net), Python 3 (`pandas`, `openpyxl`, and ML segmentation dependencies), and an Excel viewer for reports
-* Standalone `TileSpot_.jar` release and full usage manual coming soon in the [Releases](../../releases) page
+* [x] Classical DAPI (`Otsu` + `Watershed`) and PLA puncta macro pipeline (`Lopez-Cano et al., 2019` protocol)
+* [x] Automated condition/replicate parser (`WT`, `KO`, `HEK`, `Position` / `R` tags) and multi-experiment Excel summarizer
+* [ ] **In Progress:** Integrating machine-learning nuclear segmentation and per-cell PLA puncta assignment across 100+ TileScan datasets
+* [ ] **Upcoming:** Packaging as a standalone `TileSpot_.jar` release with full manual in [Releases](../../releases)
 
 <br />
 
