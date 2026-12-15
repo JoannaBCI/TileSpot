@@ -37,4 +37,6 @@ This plugin is being developed by Joanna Jebasingh (NIH Postbac and programmer) 
 
 > Lopez-Cano, M., Fernández-Dueñas, V., & Ciruela, F. Proximity Ligation Assay Image Analysis Protocol: Addressing Receptor–Receptor Interactions. *Methods in Molecular Biology* 2040, Chapter 3 (2019). > ## Further Reading
 
+**Why machine learning for TileSpot?** PLA puncta are counted per nucleus, so missed or merged nuclei can skew the results. In a fluorescence imaging benchmark, deep learning segmented nuclei more accurately than classical methods and was better at separating touching nuclei.
+
 > Caicedo, J. C., Roth, J., Goodman, A., Becker, T., Karhohs, K. W., Broisin, M., Molnar, C., McQuin, C., Singh, S., Theis, F. J., & Carpenter, A. E. (2019). Evaluation of deep learning strategies for nucleus segmentation in fluorescence images. *Cytometry Part A*, 95(9), 952-965. https://doi.org/10.1002/cyto.a.23863
