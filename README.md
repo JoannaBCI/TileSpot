@@ -39,8 +39,6 @@ This plugin is being developed by Joanna Jebasingh (NIH Postbac and programmer) 
 
 > Lopez-Cano, M., Fernández-Dueñas, V., & Ciruela, F. Proximity Ligation Assay Image Analysis Protocol: Addressing Receptor–Receptor Interactions. *Methods in Molecular Biology* 2040, Chapter 3 (2019).
 
-## Further Reading
-
 **Why machine learning for TileSpot?** PLA dots are counted per nucleus, so missed dots or merged nuclei can skew the results. Spotiflow, a deep learning spot detector for fluorescence microscopy, is the benchmark TileSpot's dot model will be compared against.
 
 > Dominguez Mantes, A., Herrera, A., Khven, I., Schlaeppi, A., Kyriacou, E., Tsissios, G., Skoufa, E., Santangeli, L., Buglakova, E., Durmus, E. B., ... La Manno, G., & Weigert, M. (2025). Spotiflow: accurate and efficient spot detection for fluorescence microscopy with deep stereographic flow regression. *Nature Methods*, 22, 1495-1504. https://doi.org/10.1038/s41592-025-02662-x
