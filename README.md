@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="TileSpot - Under Development" width="100%" />
+<img width="2048" height="512" alt="banner" src="https://github.com/user-attachments/assets/1416afd5-8b89-487c-9429-04408c11793b" />
+
 
 </div>
 
@@ -10,7 +11,8 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with a context-awar
 
 <br />
 
-<img src="assets/planned-features.jpg" alt="Planned Features" width="100%" />
+<img width="2640" height="352" alt="planned-features" src="https://github.com/user-attachments/assets/10149da1-ea47-4270-bde8-b063e3a1282e" />
+
 
 * Finds every LAS X TIFF in `A` / `B` well folders, copies it into a `Raw` folder, and renames it to the `A1R1` format
 * Parses conditions and replicates from folder paths or filenames (`WT`, `KO`, `KO2`, `HEK`, `R` / `Position` tags)
@@ -22,7 +24,8 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with a context-awar
 
 <br />
 
-<img src="assets/roadmap.jpg" alt="Current Status & Roadmap" width="100%" />
+<img width="2640" height="352" alt="roadmap" src="https://github.com/user-attachments/assets/f8ec7a25-06ef-4ea6-83c5-5f1324295631" />
+
 
 * [x] Classical DAPI and PLA puncta macro pipeline (`Lopez-Cano et al., 2019` protocol)
 * [x] LAS X file discovery, `A1R1` renaming, and condition/replicate parser with formula-based Excel summary
@@ -33,7 +36,8 @@ It pairs ImageJ/Fiji Z-projection and background subtraction with a context-awar
 
 <br />
 
-<img src="assets/acknowledgements.jpg" alt="Acknowledgements" width="100%" />
+<img width="2640" height="352" alt="acknowledgements" src="https://github.com/user-attachments/assets/7e092b81-7eaf-4d17-b391-e18f40886833" />
+
 
 This plugin is being developed by Joanna Jebasingh (NIH Postbac and programmer) in the Sergey M. Bezrukov Lab at NICHD, NIH, automating and extending the PLA image analysis protocol by Lopez-Cano, Fernández-Dueñas, and Ciruela (2019):
 
